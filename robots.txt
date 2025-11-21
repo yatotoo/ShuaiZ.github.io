@@ -1,3 +1,3 @@
 User-agent: *
 
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://yatotoo.github.io/ShuaiZ.github.io/sitemap.xml
